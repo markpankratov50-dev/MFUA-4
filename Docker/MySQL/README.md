@@ -68,7 +68,7 @@ docker run -d \
 docker exec -it my-mysql mysql -u root -p
 ```
 
-![1](/MySQL/png/1.png)
+![1](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/1.png)
 
 > Пароль: rootpassword
 
