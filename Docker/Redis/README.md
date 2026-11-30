@@ -18,4 +18,4 @@ docker exec -it my-redis redis-cli
 
 Внутри Redis: ping → PONG, SET key value, GET key - ?
 
-![2]()
+![2](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Redis/6.PNG)
