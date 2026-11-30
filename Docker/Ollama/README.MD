@@ -56,7 +56,7 @@ docker run -d -p 8081:8080 \
 docker exec -it open-webui ollama pull llama3.2:1b
 ```
 
-![2](2.png)
+![2](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Ollama/img/2.png)
 
 показать установленные модели:
 ```shell
