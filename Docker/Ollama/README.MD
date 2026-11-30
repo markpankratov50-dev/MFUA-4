@@ -63,4 +63,4 @@ docker exec -it open-webui ollama pull llama3.2:1b
 docker exec -it open-webui ollama list
 ```
 
-![3](3.png)
+![3](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Ollama/img/3.png)
