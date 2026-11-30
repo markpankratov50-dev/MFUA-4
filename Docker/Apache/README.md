@@ -26,13 +26,13 @@ docker run -d --name my-apache -p 8081:80 httpd
 ```shell
 docker exec -it my-apache bash
 ```
-![3]()
+![3](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Apache/3.png)
 
 Установить текстовый редактор командной строки Micro:
 ```shell
 apt update && apt install -y micro
 ```
-![4](/mfuawork/2_DB&OS/Docker/Apache/4.png)
+![4](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Apache/4.png)
 
 
 Открыть файл `index.html` для редактирования содержимого
@@ -46,7 +46,7 @@ micro /usr/local/apache2/htdocs/index.html
 
 [Проверьте результат по адрес http://localhost:8081](http://localhost:8081)
 
-![5](/mfuawork/2_DB&OS/Docker/Apache/5.png)
+![5](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Apache/5.png)
 
 Выйти из контейнера:
 ```shell
