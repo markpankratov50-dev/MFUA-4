@@ -17,7 +17,7 @@ docker run -d --name my-apache -p 8081:80 httpd
 
 
 [Откройте адрес http://localhost:8081 в браузере](http://localhost:8081)
-![2](/mfuawork/2_DB&OS/Docker/Apache/2.png)
+![2](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Apache/2.png)
 
 
 ### Редактирование веб-страницы
@@ -26,7 +26,7 @@ docker run -d --name my-apache -p 8081:80 httpd
 ```shell
 docker exec -it my-apache bash
 ```
-![3](/mfuawork/2_DB&OS/Docker/Apache/3.png)
+![3]()
 
 Установить текстовый редактор командной строки Micro:
 ```shell
