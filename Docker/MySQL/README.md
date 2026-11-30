@@ -87,6 +87,6 @@ SELECT version();
 exit
 ```
 
-![2](/MySQL/png/2.png)
+![2](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/2.png)
 
 
