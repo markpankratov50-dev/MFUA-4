@@ -30,7 +30,7 @@ docker run -d \
   -p 8084:8080 \
   adminer:latest
 ```
-![2](2.png)
+![2](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Adminer/8.PNG)
 
 [Откройте: http://localhost:8084](http://localhost:8084)
 
