@@ -20,6 +20,7 @@ docker run -d `
   -p 8084:8080 `
   adminer:latest
 ```
+![1](1.png)
 
 
 Запустите **Adminer** в **Git-Bash/Linux/WSL 2.0/Mac**
@@ -29,12 +30,11 @@ docker run -d \
   -p 8084:8080 \
   adminer:latest
 ```
-
+![2](2.png)
 
 [Откройте: http://localhost:8084](http://localhost:8084)
 
-
-
+![3](3.png)
 
 При необходимости можно из этого же образа создать ещё один контейнер:
 ```shell
@@ -56,4 +56,3 @@ docker run -d \
 - логин: postgres
 - пароль: mysecretpassword
 
-> Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!
