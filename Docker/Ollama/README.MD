@@ -33,7 +33,7 @@ docker exec -it ollama ollama run phi4
 docker run -d -p 3000:8081 -v ollama:/root/.ollama -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:ollama
 ```
 
-![1](1.png)
+![1](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Ollama/img/1.png)
 
 
 [Открыть чат в браузере](http://localhost:3000)
