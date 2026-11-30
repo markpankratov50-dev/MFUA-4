@@ -12,7 +12,7 @@
 ```shell
 docker run -d --name my-apache -p 8081:80 httpd
 ```
-![1](/mfuawork/2_DB&OS/Docker/Apache/1.png)
+![1](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Apache/1.png)
 
 
 
