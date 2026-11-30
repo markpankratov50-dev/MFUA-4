@@ -68,7 +68,7 @@ docker run -d \
 docker exec -it my-mysql mysql -u root -p
 ```
 
-![1](1.png)
+![1](/png/1.png)
 
 > Пароль: rootpassword
 
@@ -87,6 +87,6 @@ SELECT version();
 exit
 ```
 
-![2](2.png)
+![2](/png/2.png)
 
 
