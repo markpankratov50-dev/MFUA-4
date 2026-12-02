@@ -20,7 +20,7 @@ docker run -d `
   -p 8084:8080 `
   adminer:latest
 ```
-![1](1.png)
+![1](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Adminer/7.png)
 
 
 Запустите **Adminer** в **Git-Bash/Linux/WSL 2.0/Mac**
