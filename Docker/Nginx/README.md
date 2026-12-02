@@ -18,7 +18,7 @@
 docker version
 ```
 
-![1](1.png)
+![1](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Nginx/png/1.png)
 
 > Готовые образы берутся из сторонних источников: **Docker Hub** или другие
 
@@ -48,7 +48,7 @@ docker container prune $(docker ps -q)
 ```shell
 docker ps -a
 ```
-![2](2.png)
+![2](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Nginx/png/2.png)
 
 - Опционально можно удалить ненужные образы. Показать текущие образы:
 ```shell
@@ -76,7 +76,7 @@ docker rmi $(docker images -q)
 ```shell
 docker search nginx
 ```
-![Скрин вывода поиска по слову nginx](3.png)
+![Скрин вывода поиска по слову nginx](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Nginx/png/3.png)
 
 Так же готовый образ можно искать в **Docker Desktop**
 
@@ -92,7 +92,7 @@ docker run -d --name my-nginx -p 80:80 nginx
 docker ps -a
 ```
 
-![Тут нужен скриншот](4.png)
+![Тут нужен скриншот](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Nginx/png/4.png)
 
 Показать загруженный на ваш компьютер образ
 ```shell
@@ -106,11 +106,11 @@ docker images
 curl http://localhost/
 ```
 
-![Скрин вывода curl](5.png)
+![Скрин вывода curl](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Nginx/png/5.png)
 
 Способ 2 - [открыть http://localhost/ адрес в браузере](http://localhost/)
 
-![Скрин nginx в браузере](6.png)
+![Скрин nginx в браузере](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Nginx/png/6.png)
 
 Опционально, если нужно только получить готовый образ, без создания и запуска контейнера, то
 ```shell
