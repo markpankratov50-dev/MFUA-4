@@ -13,31 +13,31 @@
 
 Перед выполнением этого задания рекомендуется завершить и удалить все имеющиеся учебные контейнеры:
 
-Остановить все запущенные контейнеры:![1](1.png)
+Остановить все запущенные контейнеры:![1](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/speedtest/png/1.png)
 ```shell
 docker stop $(docker ps -q)
 ```
-Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:![2](2.png)
+Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:![2](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/speedtest/png/2.png)
 ```shell
 docker container prune
 ```
 > **Prune** — удаляйте ненужные контейнеры, чтобы не засорять ваш Docker!
 
-Или так удалить все учебные контейнеры (включая запущенные — принудительно):![3](3.png)
+Или так удалить все учебные контейнеры (включая запущенные — принудительно):
 ```shell
 docker rm -f $(docker ps -aq)
 ```
-Очистить все ненужные (учебные) тома:![4](4.png)
+Очистить все ненужные (учебные) тома:![4](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/speedtest/png/4.png)
 ```shell
 docker volume prune -a
 ```
 Опционально: можно удалить образы и кеш сборок в Docker
 
-Удаление всех образов![5](5.png)
+Удаление всех образов![5](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/speedtest/png/5.png)
 ```shell
 docker image prune -a
 ```
-Очистить кэш всех сборок:![6](6.png)
+Очистить кэш всех сборок:![6](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/speedtest/png/6.png)
 ```shell
 docker builder prune -a
 ```
@@ -47,7 +47,7 @@ docker builder prune -a
 ***
 
 ### 2. Получение образа, создание и запуск контейнера Speedtest
-![7](7.png)
+![7](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/speedtest/png/7.png)
 ```shell
 docker run -d -p 158:80 --name speedtest-server adolfintel/speedtest
 ```
