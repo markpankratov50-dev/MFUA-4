@@ -14,7 +14,7 @@
 Перед выполнением этого задания рекомендуется завершить и удалить все имеющиеся учебные контейнеры:
 
 Остановить все запущенные контейнеры:
-![1](1.png)
+![1](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/AltInDocker/png/1.png)
 ```shell
 docker stop $(docker ps -q)
 ```
@@ -24,24 +24,24 @@ docker container prune
 ```
 > **Prune** — удаляйте ненужные контейнеры, чтобы не засорять ваш Docker!
 
-![2](2.png)
+![2](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/AltInDocker/png/2.png)
 Или так удалить все учебные контейнеры (включая запущенные — принудительно):
 ```shell
 docker rm -f $(docker ps -aq)
 ```
-![3](3.png)
+![3](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/AltInDocker/png/3.png)
 Очистить все ненужные (учебные) тома:
 ```shell
 docker volume prune -a
 ```
 Опционально: можно удалить образы и кеш сборок в Docker
 
-![4](4.png) Удаление всех образов
+![4](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/AltInDocker/png/4.png) Удаление всех образов
 ```shell
 docker image prune -a
 ```
 Очистить кэш всех сборок:
-![5](5.png)
+![5](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/AltInDocker/png/5.png)
 ```shell
 docker builder prune -a
 ```
@@ -50,11 +50,11 @@ docker builder prune -a
 
 ***
 
-Загрузить готовый образ Alt ![6](6.png)
+Загрузить готовый образ Alt ![6](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/AltInDocker/png/6.png)
 ```shell
 docker pull alt:sisyphus
 ```
-Запустить и использовать![7](7.png)
+Запустить и использовать![7](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/AltInDocker/png/7.png)
 ```shell
 docker run -ti --rm --name alt alt:sisyphus /bin/bash
 ```
