@@ -8,7 +8,7 @@
 ```shell
 docker run --rm -it --shm-size=512m -p 6901:6901 -e VNC_PW=password kasmweb/doom:1.19.0
 ```
-[После установки открыть в браузере этот адрес](https://localhost:6901/)![2](2.png)
+[После установки открыть в браузере этот адрес](https://localhost:6901/)![2](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Doom/png/2.png)
 
 Логин: `kasm_user`
 Пароль: `password`
