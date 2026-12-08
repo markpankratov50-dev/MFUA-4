@@ -16,31 +16,31 @@
 Перед выполнением этого задания рекомендуется завершить и удалить все имеющиеся учебные контейнеры:
 
 Остановить все запущенные контейнеры:
-```shell ![1](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/3.PNG)
+```shell ![3](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/3.PNG)
 docker stop $(docker ps -q)
 ```
 Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:
-```shell ![2](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/4.PNG)
+```shell ![4](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/4.PNG)
 docker container prune
 ```
 > **Prune** — удаляйте ненужные контейнеры, чтобы не засорять ваш Docker!
 
 Или так удалить все учебные контейнеры (включая запущенные — принудительно):
-```shell ![3](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/7.png)
+```shell ![7](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/7.png)
 docker rm -f $(docker ps -aq)
 ```
 Очистить все ненужные (учебные) тома:
-```shell ![4](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/6.PNG)
+```shell ![6](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/6.PNG)
 docker volume prune -a
 ```
 Опционально: можно удалить образы и кеш сборок в Docker
 
 Удаление всех образов
-```shell ![5](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/8.PNG)
+```shell ![8](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/8.PNG)
 docker image prune -a
 ```
 Очистить кэш всех сборок:
-```shell ![6](9.PNG)
+```shell ![9](9.PNG)
 docker builder prune -a
 ```
 
