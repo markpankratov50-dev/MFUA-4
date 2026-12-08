@@ -40,7 +40,7 @@ docker volume prune -a
 docker image prune -a
 ```
 Очистить кэш всех сборок:
-```shell ![6](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/9.PNG)
+```shell ![6](9.PNG)
 docker builder prune -a
 ```
 
