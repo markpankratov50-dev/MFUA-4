@@ -16,7 +16,7 @@
 Перед выполнением этого задания рекомендуется завершить и удалить все имеющиеся учебные контейнеры:
 
 Остановить все запущенные контейнеры:
-```shell ![2](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/3.PNG)
+```shell ![1](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/3.PNG)
 docker stop $(docker ps -q)
 ```
 Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:
@@ -68,7 +68,7 @@ docker run -d \
 docker exec -it my-mysql mysql -u root -p
 ```
 
-![1](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/1.png)
+![7](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/1.png)
 
 > Пароль: rootpassword
 
@@ -87,6 +87,6 @@ SELECT version();
 exit
 ```
 
-![2](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/2.png)
+![8](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/2.png)
 
 
