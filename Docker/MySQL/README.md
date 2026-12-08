@@ -15,32 +15,32 @@
 
 Перед выполнением этого задания рекомендуется завершить и удалить все имеющиеся учебные контейнеры:
 
-Остановить все запущенные контейнеры:
-```shell ![3](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/3.PNG)
+Остановить все запущенные контейнеры:![3](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/3.PNG)
+```shell 
 docker stop $(docker ps -q)
 ```
-Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:
-```shell ![4](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/4.PNG)
+Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:![4](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/4.PNG)
+```shell 
 docker container prune
 ```
 > **Prune** — удаляйте ненужные контейнеры, чтобы не засорять ваш Docker!
 
-Или так удалить все учебные контейнеры (включая запущенные — принудительно):
-```shell ![7](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/7.png)
+Или так удалить все учебные контейнеры (включая запущенные — принудительно):![7](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/7.png)
+```shell 
 docker rm -f $(docker ps -aq)
 ```
-Очистить все ненужные (учебные) тома:
-```shell ![6](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/6.PNG)
+Очистить все ненужные (учебные) тома:![6](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/6.PNG)
+```shell 
 docker volume prune -a
 ```
 Опционально: можно удалить образы и кеш сборок в Docker
 
-Удаление всех образов
-```shell ![8](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/8.PNG)
+Удаление всех образов ![8](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/8.PNG)
+```shell 
 docker image prune -a
 ```
-Очистить кэш всех сборок:
-```shell ![9](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/9.PNG)
+Очистить кэш всех сборок:![9](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/MySQL/png/9.PNG)
+```shell 
 docker builder prune -a
 ```
 
