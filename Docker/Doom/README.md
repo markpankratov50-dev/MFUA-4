@@ -4,7 +4,7 @@
 
 ### Способ 1
 
-Получить образ, создать и запустить контейнер![1](1.png)
+Получить образ, создать и запустить контейнер![1](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Doom/png/1.png)
 ```shell
 docker run --rm -it --shm-size=512m -p 6901:6901 -e VNC_PW=password kasmweb/doom:1.19.0
 ```
