@@ -13,31 +13,31 @@
 
 Перед выполнением этого задания рекомендуется завершить и удалить все имеющиеся учебные контейнеры:
 
-Остановить все запущенные контейнеры:![1](1.png)
+Остановить все запущенные контейнеры:![1](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Apache%2BStaticSite/png/%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BA%D0%B8%201.PNG)
 ```shell
 docker stop $(docker ps -q)
 ```
-Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:![2](2.png)
+Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:![2](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Apache%2BStaticSite/png/%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BA%D0%B8%202.PNG)
 ```shell
 docker container prune
 ```
 > **Prune** — удаляйте ненужные контейнеры, чтобы не засорять ваш Docker!
 
-Или так удалить все учебные контейнеры (включая запущенные — принудительно):![3](3.png)
+Или так удалить все учебные контейнеры (включая запущенные — принудительно):![3]()
 ```shell
 docker rm -f $(docker ps -aq)
 ```
-Очистить все ненужные (учебные) тома:![4](4.png)
+Очистить все ненужные (учебные) тома:![4](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Apache%2BStaticSite/png/%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BA%D0%B8%203.PNG)
 ```shell
 docker volume prune -a
 ```
 Опционально: можно удалить образы и кеш сборок в Docker
 
-Удаление всех образов![5](5.png)
+Удаление всех образов![5]()
 ```shell
 docker image prune -a
 ```
-Очистить кэш всех сборок:![6](6.png)
+Очистить кэш всех сборок:![6](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Apache%2BStaticSite/png/%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BA%D0%B8%204.PNG)
 ```shell
 docker builder prune -a
 ```
@@ -52,7 +52,7 @@ docker builder prune -a
 ```shell
 cd ~ && mkdir my-site && cd my-site && touch index.html
 ```
-Выполните эту команду для вставки в index.html короткого кода:![7](7.png)
+Выполните эту команду для вставки в index.html короткого кода:![7](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Apache%2BStaticSite/png/%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BA%D0%B8%206.PNG)
 ```shell
 echo '<h1>Hello Docker!</h1>' > index.html
 ```
@@ -73,7 +73,7 @@ echo '<h1>Hello Docker!</h1>' > index.html
 
 <u>Находясь в папке проекта</u> `my-site`, выполните загрузку образа, создание контейнера с сервером и его запуск:
 
-**Git-Bash/Linux/WSL 2.0/Mac**
+**Git-Bash/Linux/WSL 2.0/Mac** [8](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Apache%2BStaticSite/png/%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BA%D0%B8%207.PNG)
 ```shell
 docker run -d \
   --name my-apache-site \
