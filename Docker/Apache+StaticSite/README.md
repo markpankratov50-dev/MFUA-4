@@ -73,7 +73,7 @@ echo '<h1>Hello Docker!</h1>' > index.html
 
 <u>Находясь в папке проекта</u> `my-site`, выполните загрузку образа, создание контейнера с сервером и его запуск:
 
-**Git-Bash/Linux/WSL 2.0/Mac** [8](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Apache%2BStaticSite/png/%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BA%D0%B8%207.PNG)
+**Git-Bash/Linux/WSL 2.0/Mac** 
 ```shell
 docker run -d \
   --name my-apache-site \
@@ -81,8 +81,7 @@ docker run -d \
   -v $(pwd):/usr/local/apache2/htdocs \
   httpd:alpine
 ```
-[Откройте: http://localhost:8081](http://localhost:8081)
-
+[Откройте: http://localhost:8081](https://github.com/markpankratov50-dev/MFUA-4/blob/main/Docker/Apache%2BStaticSite/png/%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BA%D0%B8%207.PNG)
 Для изменения содержимого `index.html` выполните его редайтирование в **VS Code** из папки `my-site` на вашем компьютере (не внутри контейнера!). С помощью нейросети создайте красивую страницу статического сайта.
 
 Если по этому адресу будет откраться другая страница, то просто обновите страницу в браузере!
