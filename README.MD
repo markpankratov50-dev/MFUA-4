@@ -25,3 +25,5 @@ i'm a programmer
 
 # Преподаватель
 https://gitflic.ru/project/rurewa/mfua
+
+**Архитектура баз данных**
